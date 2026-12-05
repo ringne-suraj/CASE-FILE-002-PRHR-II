@@ -1,24 +1,21 @@
 # 📊 CASE FILE 002 — PRHR-II
 
-## HR Analytics — Employee Performance & Workforce Analysis
+## HR Workforce & Performance Business Analysis
 
-> **An end-to-end HR Analytics project built using Excel, MySQL, Python and Power BI to transform raw HR data into meaningful workforce and employee-performance insights.**
+> **An end-to-end Business & Workforce Analytics project using Excel, MySQL, Python, and Power BI to evaluate employee performance, retention risks, and organizational structure.**
 
 ---
 
 ## 🔎 Project Overview
 
-**PRHR-II** is the second project in my data analytics portfolio.
+**PRHR-II** is a business-focused HR analytics case study designed to support leadership and HR decision-making around workforce planning, employee performance, and attrition drivers.
 
-The project focuses on analyzing employee information, workforce structure, employee actions, tenure and performance using a complete data analytics workflow.
+Rather than jumping directly into dashboards, the project follows a structured analytical and problem-solving lifecycle:
 
-Instead of jumping directly into visualization, the project follows a structured process:
+**Requirement & Data Understanding → Data Quality Audit → SQL Business Analysis → Exploratory Analysis → Power BI Executive Reporting**
 
-**Data Understanding → Data Quality & Cleaning → SQL Business Analysis → EDA & Deep Analysis → Power BI → Final Report**
+The project demonstrates how a **Business Analyst** bridges raw operational records and executive KPIs to uncover actionable retention and workforce insights.
 
-The project was designed to demonstrate how a data analyst can take raw data and gradually transform it into business-ready insights.
-
----
 
 # 🎯 Business Objective
 
